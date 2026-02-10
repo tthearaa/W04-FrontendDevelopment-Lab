@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-black;
+}
+
+.header {
+  @apply text-yellow-500 text-3xl justify-center py-16 bg-black font-bold flex border-gray-800 border-2;
+
+}
+
+.container {
+  @apply p-3 gap-10 flex flex-col justify-center m-auto;
+}
